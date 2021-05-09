@@ -11,6 +11,7 @@
   - AOP 개념에 대한 이해 및 정리
   - AOP 활용한 Aspect 개발 및 적용
 * 멀티 프로젝트로 Aspect 와 Application 을 분리 (~5/16)
+  - [spring-boot-for-dummies/multi-project](https://github.com/psyoblade/spring-boot-for-dummies/tree/master/multi-project) 참고
   - 그레이들 멀티 프로젝트를 통해 Aspect 파트는 별도의 라이브러리로 구현
   - API 서버는 외부 해당 Aspect 라이브러리를 참조하여 사용하도록 구성
 * 다른 프로젝트에서 해당 Aspect 연동 및 적용 예제 (~5/22)
